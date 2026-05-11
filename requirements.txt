@@ -1,0 +1,6 @@
+pandas
+geopandas
+plotly
+scikit-learn
+requests
+jupyter
